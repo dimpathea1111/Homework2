@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework2</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Kalam:wght@700&display=swap');
+
+        :root {
+            --primary-font: 'Inter', sans-serif;
+            --heading-font: 'Kalam', cursive; 
+            --border-color: #1f2937;
+            --border-width: 3px;
+        }
+
+        body {
+            font-family: var(--primary-font);
+            background-color: #f7f7f7;
+            padding: 2rem 0;
+        }
+
+        .sketch-container {
+            max-width: 960px;
+            margin: 0 auto;
+            border: var(--border-width) solid var(--border-color);
+            border-radius: 0.5rem; 
+            background-color: white;
+            padding: 2rem;
+        }
+
+        .thick-border-top {
+            border-top: var(--border-width) solid var(--border-color);
+        }
+        
+        .thick-border-right {
+             border-right: var(--border-width) solid var(--border-color);
+        }
+
+        h1, h2, h3 {
+            font-family: var(--heading-font);
+            color: var(--border-color);
+        }
+
+        .project-item {
+            border-bottom: var(--border-width) solid var(--border-color);
+            transition: background-color 0.1s;
+        }
+
+        .project-item:hover {
+            background-color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+<div class="sketch-container">
+
+    <header class="flex justify-between items-center pb-4 mb-4 thick-border-top pt-4" style="border-top-width: 0;">
+        <div class="flex items-center space-x-2">
+            <svg class="h-6 w-6 text-gray-800" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd" fill-rule="evenodd"></path>
+            </svg>
+            <p class="text-lg font-bold" style="font-family: var(--heading-font);">your name</p>
+        </div>
+        <nav aria-label="Primary navigation">
+            <ul class="flex space-x-6 text-sm md:text-base font-medium">
+                <li><a href="#" class="hover:underline">Home</a></li>
+                <li><a href="#" class="hover:underline">Projects</a></li>
+                <li><a href="#" class="hover:underline">Articles</a></li>
+                <li><a href="#" class="hover:underline">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="text-center py-8 mb-8">
+        <h2 class="text-5xl md:text-6xl font-extrabold mb-2 text-gray-800 tracking-tight" style="font-family: var(--heading-font);">
+            Frontend Developer
+        </h2>
+        <p class="text-sm italic text-gray-600">
+            html only with proper layout, no styling
+        </p>
+    </section>
+
+    <main class="grid grid-cols-1 md:grid-cols-3 gap-0 thick-border-top">
+        
+        <section class="p-4 thick-border-right">
+            <h3 class="text-xl md:text-2xl font-bold mb-4">Projects</h3>
+            
+            <div role="list">
+                <a href="#" class="block p-3 project-item" role="listitem">HTML Only Portfolio</a>
+                <a href="#" class="block p-3 project-item" role="listitem">Calculator</a>
+                <a href="#" class="block p-3 project-item" role="listitem">Quiz App</a>
+                <a href="#" class="block p-3 project-item" role="listitem">Countdown Timer</a>
+                <a href="#" class="block p-3 project-item" role="listitem" style="border-bottom: none;">Product Upcoming Page</a>
+            </div>
+        </section>
+
+        <section class="p-4 thick-border-right">
+            <h3 class="text-xl md:text-2xl font-bold mb-4">Work Experience</h3>
+            
+            <article class="mb-6">
+                <h4 class="text-lg font-semibold mb-1">roadmap.sh</h4>
+                <p class="text-gray-700 text-sm">Solved all the frontend projects</p>
+                <a href="#" class="text-blue-600 text-sm font-medium hover:underline block mt-1" aria-label="Visit my Profile for roadmap.sh">Visit my Profile</a>
+            </article>
+
+            <article class="mb-6 thick-border-top pt-4">
+                <h4 class="text-lg font-semibold mb-1">OpenSource Work</h4>
+                <p class="text-gray-700 text-sm">Contributed to 50 opensource projects. Made my own projects with 200 GitHub Stars.</p>
+                <a href="#" class="text-blue-600 text-sm font-medium hover:underline block mt-1" aria-label="Visit my GitHub Profile">Visit my GitHub Profile</a>
+            </article>
+        </section>
+
+        <section class="p-4">
+            <h3 class="text-xl md:text-2xl font-bold mb-4">Education</h3>
+            
+            <p class="mb-4 text-gray-700 text-sm">
+                Graduated with 3.76 out of 4 CGPA. Won Acme Hackathon. Organized 30 sessions.
+            </p>
+
+            <h4 class="text-base font-semibold mb-2">Courses I took:</h4>
+            <ul class="list-none space-y-1 text-sm text-gray-700 pl-0">
+                <li class="flex items-start">
+                    <span class="mr-2">-</span> <span>Object Oriented Programming</span>
+                </li>
+                <li class="flex items-start">
+                    <span class="mr-2">-</span> <span>Data Structures and Algorithms</span>
+                </li>
+                <li class="flex items-start">
+                    <span class="mr-2">-</span> <span>Web Engineering</span>
+                </li>
+                <li class="flex items-start">
+                    <span class="mr-2">-</span> <span>Artificial Intelligence</span>
+                </li>
+                <li class="flex items-start">
+                    <span class="mr-2">-</span> <span>Human Computer Interaction</span>
+                </li>
+                <li class="flex items-start">
+                    <span class="mr-2">-</span> <span>Computer Graphics</span>
+                </li>
+                <li class="flex items-start">
+                    <span class="mr-2">-</span> <span>Database Management Systems</span>
+                </li>
+                <li class="flex items-start">
+                    <span class="mr-2">-</span> <span>Distributed Database Systems</span>
+                </li>
+                <li class="flex items-start">
+                    <span class="mr-2">-</span> <span>Discreet Mathematics</span>
+                </li>
+            </ul>
+        </section>
+    </main>
+    
+    <section class="pt-8 mt-8 thick-border-top">
+        <h3 class="text-xl md:text-2xl font-bold mb-6">Reviews from my Teachers</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <figure class="p-4 border-2 border-gray-400 rounded-xl bg-white">
+                <blockquote class="text-sm italic mb-3 text-gray-900">
+                    <p>John doe was a brilliant student always stood out with his assignments.</p>
+                </blockquote>
+                <figcaption class="text-left">
+                    <p class="font-semibold text-sm text-gray-500">Jane Doe</p>
+                    <p class="text-xs text-gray-500">Assistant Professor</p>
+                </figcaption>
+            </figure>
+            
+            <figure class="p-4 border-2 border-gray-400 rounded-xl bg-white">
+                <blockquote class="text-sm italic mb-3 text-gray-800">
+                    <p>John doe was a brilliant student always stood out with his assignments.</p>
+                </blockquote>
+                <figcaption class="text-left">
+                    <p class="font-semibold text-sm text-gray-500">Jane Doe</p>
+                    <p class="text-xs text-gray-500">Assistant Professor</p>
+                </figcaption>
+            </figure>
+            
+            <figure class="p-4 border-2 border-gray-400 rounded-xl bg-white">
+                <blockquote class="text-sm italic mb-3 text-gray-800">
+                    <p>John doe was a brilliant student always stood out with his assignments.</p>
+                </blockquote>
+                <figcaption class="text-left">
+                    <p class="font-semibold text-sm text-gray-500">Jane Doe</p>
+                    <p class="text-xs text-gray-500">Assistant Professor</p>
+                </figcaption>
+            </figure>
+            
+        </div>
+    </section>
+  <footer class="text-center pt-8 mt-8 text-sm text-gray-600 thick-border-top">
+        <p class="text-base font-bold text-gray-800" style="font-family: var(--heading-font);">© all rights reserved 2025</p>
+    </footer>
+
+</div>
+
+</body>
+</html>

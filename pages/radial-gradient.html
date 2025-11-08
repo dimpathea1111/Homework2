@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    div{
+        display: inline-block;
+        width: 300px;
+        height: 200px;
+    }
+
+    .box1-radial{
+        background: radial-gradient(circle, red,  yellow , blue green);
+    }
+
+    .box2-radial{
+        background: radial-gradient(circle at center, #ffff, #ff0000, #0000ff);
+    }
+
+    .box3-radial{
+        background: radial-gradient(ellipse at center, #ff0000, #0000 30% , #0000ff 100% );
+    }
+
+    .box4-radial{
+        background: radial-gradient(circle 20% 30%, #ff0000, #acdbac);
+    }
+
+    .box5-radial{
+        background: radial-gradient(circle at bottom right,#ff0000, #acdbac 50%);
+    }
+    .box6-radial{
+       background: radial-gradient(ircle at bottom right,#ff0000, #acdbac, #bbbc); 
+    }
+</style>
+<body>
+    <div class="box1-radial"></div>
+    <div class="box2-radial"></div>
+    <div class="box3-radial"></div>
+    <div class="box4-radial"></div>
+    <div class="box5-radial"></div>
+    <div class="box6-radial"></div>
+</body>
+</html>
